@@ -1,0 +1,6 @@
+
+RewriteEngine on
+RewriteCond %{HTTP_HOST} ^pcommerce\.ir$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.pcommerce\.ir$
+RewriteRule ^/?$ "https\:\/\/pcomco\.com\/" [R=301,L]
+
